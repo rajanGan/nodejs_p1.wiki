@@ -10,3 +10,6 @@ npm init
 >     customField: 'Example custom field',
 >     otherCustomField: 'This example field is really cool'
 > }
+
+Default package.json file
+> npm init --yes 
