@@ -13,3 +13,10 @@ npm init
 
 Default package.json file
 > npm init --yes 
+
+set default config options for the init command
+> npm set init.author.email "example-user@example.com"
+
+> npm set init.author.name "example_user"
+
+> npm set init.license "MIT"
