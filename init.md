@@ -3,6 +3,7 @@
 ### Ref: 
 * https://docs.npmjs.com/creating-a-package-json-file
 * https://nodesource.com/blog/the-basics-of-package-json-in-node-js-and-npm/
+* https://nodesource.com/blog/semver-a-primer/
 
 #### interactively create package.json file
 npm init
